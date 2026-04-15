@@ -1,0 +1,6 @@
+Date,Category,Description,Amount,Type,Month,Weekday
+2024-04-01,Food,Pizza,250,Expense,April,Monday
+2024-04-02,Salary,Salary,50000,Income,April,Tuesday
+2024-04-03,Travel,Uber,350,Expense,April,Wednesday
+2024-04-04,Bills,Electricity,1200,Expense,April,Thursday
+2024-04-05,Shopping,Clothes,2000,Expense,April,Friday
